@@ -26,7 +26,7 @@ export async function loader({ request }: Route.LoaderArgs) {
     const input = Buffer.from(await upstream.arrayBuffer());
     const output =
       format === "avif"
-        ? await sharp(input).avif({ quality: 85, effort: 9, chromaSubsampling: "4:2:0" }).toBuffer()
+        ? await sharp(input).avif({ quality: 60, effort: 6, chromaSubsampling: "4:2:0" }).toBuffer()
         : await sharp(input).webp({ quality: 85, effort: 6, smartSubsample: true }).toBuffer();
 
     return new Response(new Uint8Array(output), {
