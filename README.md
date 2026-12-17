@@ -12,7 +12,7 @@ Built with **React Router v7** (framework mode, successor of Remix), **TypeScrip
 
 - Accepts several link formats: `youtube.com/watch?v=`, `youtu.be/`, `youtube.com/embed/`, `youtube.com/v/`, or the bare 11-character video ID.
 - Shows 5 resolutions: 1920×1080, 640×480, 480×360, 320×180 and 120×90.
-- Download the original JPG from YouTube, or convert to WebP/AVIF on the server (AVIF quality 60, WebP quality 85, high compression effort, original dimensions and no metadata).
+- Download the original JPG from YouTube, or convert to WebP/AVIF on the server (quality 85, maximum compression effort, original dimensions and no metadata).
 - Sizes that don't exist for a video (common for `maxres`) are shown as "Not available".
 - The search lives in the URL (`/?url=...`), so results can be shared.
 - Responsive layout, dark theme.
